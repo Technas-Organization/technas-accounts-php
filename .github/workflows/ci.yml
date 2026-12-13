@@ -26,3 +26,4 @@ jobs:
           coverage: none
       - run: composer validate --strict
       - run: php tests/run.php
+      - run: php tests/agents.php

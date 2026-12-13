@@ -11,6 +11,6 @@
     "ext-json": "*"
   },
   "autoload": { "psr-4": { "Technas\\Accounts\\": "src/" } },
-  "scripts": { "test": "php tests/run.php" },
+  "scripts": { "test": ["php tests/run.php", "php tests/agents.php"] },
   "minimum-stability": "stable"
 }
